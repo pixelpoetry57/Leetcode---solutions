@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0238-product-of-array-except-self) |
@@ -61,4 +62,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
