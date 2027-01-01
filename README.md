@@ -6,11 +6,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0238-product-of-array-except-self) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0169-majority-element) |
 ## Linked List
 |  |
 | ------- |
@@ -35,4 +37,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/pixelpoetry57/Leetcode---solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
